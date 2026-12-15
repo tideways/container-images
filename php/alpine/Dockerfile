@@ -4,9 +4,9 @@ LABEL org.opencontainers.image.source="https://github.com/tideways/container-ima
 
 COPY --chmod=0755 get-ext-path.php /tideways/
 
-ENV TIDEWAYS_PHP_VERSION=5.49.0
-ENV TIDEWAYS_PHP_SHA256_X64=17e44ec6844220a7e92c16a6ecde47adcf1cbca48686a95fc3f1dff28fbd445c
-ENV TIDEWAYS_PHP_SHA256_ARM64=098f9be41e8a0cd9b36c3806520dc6bd5b4c47bbeeba0905c755be2f18ade7b2
+ENV TIDEWAYS_PHP_VERSION=5.49.2
+ENV TIDEWAYS_PHP_SHA256_X64=54bf6fa3edd544c5fd1e741f4e9678db479824bcad6dba9e78ab48ccd360f160
+ENV TIDEWAYS_PHP_SHA256_ARM64=ceb74fa3a358d2e631b824dcc89176fcbd967cbbe9c9ad0869d5154c9dd7b08e
 
 RUN set -eux; \
 	apk add --no-cache --virtual .build-deps \
